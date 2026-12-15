@@ -1,0 +1,17 @@
+SELECT Price_USD, Units_Sold,
+(Price_USD * Units_Sold) AS Revenue_USD,
+((Price_USD - Units_Cost_USD) * Units_Sold) AS Net_Profit_USD,
+CASE
+WHEN Price_USD <= 18 THEN 'Low Price (High Volume)'
+WHEN Price_USD BETWEEN 20 AND 28 THEN 'Optimal Profit Zone'
+ELSE 'Overpriced (Demand Drop)'
+END AS Pricing_Tier
+FROM US_Pricing
+ORDER BY Net_Profit_USD DESC;
+
+SELECT Region,
+SUM((Price_USD - Units_Cost_USD) * Units_Sold) AS Total_Profit_USD
+FROM US_Pricing
+GROUP BY Region
+ORDER BY Total_Profit_USD DESC;
+
