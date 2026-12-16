@@ -1,15 +1,21 @@
- # Husnain Rajput | Applied Economics & Quantitative Analytics
+# Husnain Rajput | Applied Economics & Quantitative Analytics
 
-Core Stack: Python (Pandas, Statsmodels, Matplotlib) | SQL | Power BI & DAX | Excel & Power Query | Econometrics & Statistical Modeling
+**Core Stack:** Python (Pandas, Statsmodels, Matplotlib) | SQL | Power BI & DAX | Excel & Power Query | Econometrics & Statistical Modeling
 
 ---
 
- Portfolio Projects
+### 1. [US E-Commerce Price Elasticity & Profit Optimization](./04_US_Ecommerce_Price_Elasticity) *(Commercial Capstone)*
+- **Objective:** Modeled price-demand sensitivity across $15–$40 price tiers to eliminate underpricing and overpricing margin traps.
+- **Key Impact:** Identified the **$25 optimal price sweet spot**, generating **$6,120 peak net profit** (**+68% lift** over the $15 baseline) with a strict conversion kill-switch.
+- **Tools:** Python, SQL, Power BI & DAX, Excel & Power Query.
 
-1. [04_US_Ecommerce_Price_Elasticity](./04_US_Ecommerce_Price_Elasticity) (Commercial Pricing Capstone)
-   - Focus: Price-demand sensitivity modeling, unit economics, and profit optimization ($25 optimal price point -> +68% profit lift).
-   - Tools: Python, SQL, Power BI & DAX, Excel & Power Query.
+![Price Elasticity Chart](./04_US_Ecommerce_Price_Elasticity/Price_Elasticity_Clean.png)
 
-2. [US Federal Reserve Monetary Policy & Spending Lag Model](./4.%2002_US_Monetary_Policy_Lag_Model)  (Live Federal Reserve Econometrics)
-   - Focus: Time-series lag and OLS regression analysis across 129 months of live FRED data (`FEDFUNDS`, `CPIAUCSL`, `RSXFSN`), identifying a 4-month transmission lag (`-1.50%` retail spending growth per `1%` rate hike, `p < 0.001`).
-   - Tools: Python (`pandas`, `statsmodels`, `matplotlib`).
+---
+
+### 2. [US Federal Reserve Interest Rate & Consumer Spending Lag Model](./4.%2002_US_Monetary_Policy_Lag_Model) *(Live Econometrics)*
+- **Objective:** Quantified the transmission lag between Federal Funds Rate hikes and YoY US Retail Spending growth across 129 months of live FRED data (2015–2026).
+- **Key Impact:** Identified a **4-month peak transmission lag** (`r = -0.411`), showing every **1% rate hike** reduces retail spending growth by **1.50 percentage points** (`p < 0.001`).
+- **Tools:** Python (`pandas`, `statsmodels`, `matplotlib`).
+
+![Monetary Policy Lag Curve](./4.%2002_US_Monetary_Policy_Lag_Model/Monetary_Policy_Lag_Curve.png)
