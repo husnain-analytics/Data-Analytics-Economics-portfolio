@@ -9,7 +9,7 @@
 - **Key Impact:** Identified the **$25 optimal price sweet spot**, generating **$6,120 peak net profit** (**+68% lift** over the $15 baseline) with a strict conversion kill-switch.
 - **Tools:** Python, SQL, Power BI & DAX, Excel & Power Query.
 
-![Price Elasticity Chart](./04_US_Ecommerce_Price_Elasticity/Price_Elasticity_Clean.png)
+![Price Elasticity Chart](./04_US_Ecommerce_Price_Elasticity/Screenshot%202026-12-15%20210456.png)
 
 ---
 
